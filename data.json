@@ -517,6 +517,9 @@
     },
     {
       "2026-12-31": "Shopify"
+    },
+    {
+      "2027-01-01": "Magento"
     }
   ],
   "JAKO": [
@@ -1140,6 +1143,9 @@
     },
     {
       "2026-12-31": "Unidentified"
+    },
+    {
+      "2027-01-01": "WordPress"
     }
   ],
   "Joss & Main": [
@@ -1411,6 +1417,9 @@
     },
     {
       "2026-12-31": "Shopify"
+    },
+    {
+      "2027-01-01": "Salesforce Commerce Cloud"
     }
   ],
   "COS": [
@@ -1675,6 +1684,9 @@
     },
     {
       "2026-12-29": "Unidentified"
+    },
+    {
+      "2027-01-01": "Salesforce Commerce Cloud"
     }
   ],
   "Macy's": [
@@ -1846,6 +1858,9 @@
     },
     {
       "2026-12-31": "SAP Commerce Cloud"
+    },
+    {
+      "2027-01-01": "Unidentified"
     }
   ],
   "Petco": [
@@ -1859,6 +1874,9 @@
     },
     {
       "2026-12-31": "Unidentified"
+    },
+    {
+      "2027-01-01": "Salesforce Commerce Cloud"
     }
   ],
   "REI": [
@@ -2050,6 +2068,9 @@
     },
     {
       "2026-12-31": "Unidentified"
+    },
+    {
+      "2027-01-01": "Salesforce Commerce Cloud"
     }
   ],
   "Williams Sonoma": [
@@ -2058,6 +2079,9 @@
     },
     {
       "2026-12-31": "Unidentified"
+    },
+    {
+      "2027-01-01": "Salesforce Commerce Cloud"
     }
   ],
   "& Other Stories": [
@@ -2584,6 +2608,9 @@
     },
     {
       "2026-12-31": "Salesforce Commerce Cloud"
+    },
+    {
+      "2027-01-01": "Unidentified"
     }
   ],
   "ILIA Beauty": [
@@ -3328,6 +3355,9 @@
     },
     {
       "2026-12-31": "Shopify"
+    },
+    {
+      "2027-01-01": "Salesforce Commerce Cloud"
     }
   ],
   "Tuft & Needle": [
